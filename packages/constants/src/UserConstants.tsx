@@ -182,7 +182,7 @@ export const SuspiciousActivityFlagsDescriptions: Record<keyof typeof Suspicious
 	REQUIRE_VERIFIED_PHONE: 'Requires verified phone number',
 	REQUIRE_REVERIFIED_PHONE: 'Requires re-verified phone number',
 	REQUIRE_VERIFIED_EMAIL_OR_VERIFIED_PHONE: 'Requires verified email or verified phone',
-	REQUIRE_REVERIFIED_EMAIL_OR_VERIFIED_PHONE: 'Requires re-verified email or re-verified phone',
+	REQUIRE_REVERIFIED_EMAIL_OR_VERIFIED_PHONE: 'Requires re-verified email or verified phone',
 	REQUIRE_VERIFIED_EMAIL_OR_REVERIFIED_PHONE: 'Requires verified email or re-verified phone',
 	REQUIRE_REVERIFIED_EMAIL_OR_REVERIFIED_PHONE: 'Requires re-verified email or re-verified phone',
 };
